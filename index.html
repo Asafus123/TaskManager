@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+    />
+    <script defer src="./main.js"></script>
+    <style>
+      #task-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+      }
+
+      #task-label {
+        margin: 0;
+      }
+
+      #task-delete-button {
+        background-color: rgb(255, 85, 85);
+        border: none;
+        padding-block: 8px;
+        padding-inline: 10px;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Task Management</h1>
+      <p>Create, edit, delete and complete your tasks.</p>
+      <form id="task-form">
+        <fieldset>
+          <label>
+            Task Title
+            <input
+              id="task-title-input"
+              name="title"
+              placeholder="Task title..."
+            />
+          </label>
+          <label>
+            Description
+            <textarea
+              id="task-description-input"
+              name="description"
+              placeholder="Write a description for the task..."
+              aria-label="Task description"
+            ></textarea>
+          </label>
+        </fieldset>
+
+        <input type="submit" value="Add" />
+      </form>
+      <h2>Task List</h2>
+      <div role="list" id="task-list">
+        <p id="task-list-empty">There are no tasks yet.</p>
+        <!-- <article id="task-item">
+          <header id="task-header">
+            <label id="task-label">
+              <input id="task-completed" type="checkbox" />
+              <span id="task-title">Task 1</span>
+            </label>
+            <button id="task-delete-button">Delete</button>
+          </header>
+          <main id="task-main">
+            <p id="task-description">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas
+              magni exercitationem doloribus natus non libero assumenda
+              consequuntur omnis corrupti cumque.
+            </p>
+          </main>
+          <footer id="task-footer">
+            <small id="task-created-at">Created at 10 Jan, 2025</small> |
+            <small id="task-updated-at">Last updated 10 Jan, 2025</small>
+          </footer>
+        </article> -->
+      </div>
+    </main>
+  </body>
+</html>
